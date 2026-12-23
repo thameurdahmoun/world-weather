@@ -16,6 +16,41 @@ sounds that follow rain/wind/snow/thunder intensity, hourly and 14-day
 forecasts, air quality, animated rain radar, moon phase and prayer
 times, and both Gregorian and Hijri dates.
 
+## الجديد في v1.2.0 — النافذة الحية / New in v1.2.0 — Living window
+
+- **نافذة حية كاملة** في الرئيسية: مشهد مرسوم متحرك أصلي يعكس طقس
+  مدينتك الحقيقي — شمس وقمر بموضعهما وطور القمر، مطر بشدته وبركه،
+  ثلج، ضباب، برق، قوس قزح، نجوم ويراعات ليلاً وطيور نهاراً، وناس
+  بمظلات عند المطر وسيارات وطائرات وأغنام وجمل حسب المنظر. المس
+  الشخصيات والسيارات والطيور لتفاعلات مرحة.
+- **تمرير الوقت بإصبعك** على المشهد أو بالشريط أسفله عبر الساعات حتى
+  14 يوماً، مع زر تشغيل وزر «الآن»، ومنحنى حرارة اليوم وشريط أيام
+  قابل للمس.
+- **مناظر حية أصلية** من زر المنظر على المشهد أو من «المزيد»: قرية،
+  مدينة، شاطئ وبحر، مطار، وادٍ وريف، صحراء جزائرية، مدينتي بمعلمها،
+  وصورتي — اختر صورة من المعرض فيعيش الطقس فوقها. الفصول تتبع موقع
+  المدينة (مع نصف الكرة الجنوبي) ويمكن فرض فصل يدوياً للتجربة.
+- **خلفية حية** من «المزيد ← تعيين الخلفية الحية»: سماء وطقس مدينتك
+  على الشاشة الرئيسية وشاشة القفل.
+- **حرارة دائمة** في شريط الحالة/الإشعارات و**منبه طقس** بأصوات طبيعة
+  أصلية (طيور، مطر، رياح) من «المزيد»، و**ودجتات إضافية**: ساعة وطقس،
+  اليوم، الأسبوع، 14 يوماً — إلى جانب الصغير والكبير.
+- أصوات المشهد: طيور في الصافي نهاراً وصراصير ليلاً، ومطر ورياح وثلج
+  ورعد بشدتها — زر الكتم أعلى الرئيسية.
+
+- **Living window** on Home: an original animated scene mirroring your
+  city's real weather — sun/moon position and moon phase, rain with
+  puddles, snow, fog, lightning, rainbow, stars and fireflies, people
+  with umbrellas, cars, planes, sheep and a camel. Tap characters.
+- **Scrub time with your finger** across hours up to 14 days, with play
+  and “Now”, a temperature curve and a tappable 14-day strip.
+- **Original landscapes** (scene button or More): village, city, beach,
+  airport, valley, Algerian desert, your city landmark, and your own
+  photo with weather over it. Seasons follow the city's hemisphere.
+- **Live wallpaper**, optional **persistent temperature** notification,
+  a **weather alarm** with original nature sounds, and extra widgets:
+  clock & weather, today, week and 14 days.
+
 ## الميزات / Features (v1.1.0)
 
 - **ودجت الشاشة الرئيسية** بحجمين: اضغط مطوّلاً على الشاشة الرئيسية ←
