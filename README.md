@@ -1,22 +1,54 @@
 # أجواء العالم — World Weather 🌦️
 
-تطبيق أندرويد احترافي لأحوال الطقس في **كل دول العالم**: ابحث عن أي مدينة،
-أو حدّد موقعك بـGPS، أو المس أي نقطة على خريطة العالم لترى طقسها — بالعربية
-والإنجليزية، بخلفيات حية تتغير مع الطقس والنهار والليل، وتوقعات ساعية
-و14 يوماً، وجودة هواء، ورادار مطر، والتاريخين الميلادي والهجري.
+تطبيق أندرويد احترافي لأحوال الطقس في **كل دول العالم** بالعربية
+والإنجليزية والفرنسية: ابحث عن دولة أو ولاية أو دائرة أو بلدية أو قرية
+أو مدينة، أو حدّد موقعك بـGPS، أو المس أي نقطة على خريطة العالم لترى
+طقسها — بخلفيات حية حسب الجو والمدينة (معالم مرسومة لمدن كبرى ومشاهد
+ساحلية وصحراوية وجبلية وريفية لغيرها)، وأصوات جو أصلية تتبع شدة
+المطر والرياح والثلج والرعد، وتوقعات ساعية و14 يوماً، وجودة هواء،
+ورادار مطر متحرك، والقمر ومواقيت الصلاة، والتاريخين الميلادي والهجري.
 
-A professional Android weather app for **every country on Earth**: search any
-city, use GPS, or tap anywhere on the world map — in Arabic and English, with
-living animated skies, hourly and 14-day forecasts, air quality, rain radar,
-and both Gregorian and Hijri dates.
+A professional Android weather app for **every country on Earth** in
+Arabic, English and French: search a country, province, district,
+municipality, village or city, use GPS, or tap anywhere on the world
+map — with living backgrounds by weather and city, original weather
+sounds that follow rain/wind/snow/thunder intensity, hourly and 14-day
+forecasts, air quality, animated rain radar, moon phase and prayer
+times, and both Gregorian and Hijri dates.
+
+## الميزات / Features (v1.1.0)
+
+- **ودجت الشاشة الرئيسية** بحجمين: اضغط مطوّلاً على الشاشة الرئيسية ←
+  «ودجت» ← «أجواء العالم» واسحبه. يتحدث وحده ولمسه يفتح التطبيق.
+- **إشعارات ذكية** من «المزيد»: ملخص صباحي بوقت تختاره، وتنبيهات
+  مطر/عواصف/حرارة شديدة/صقيع/رياح قوية محسوبة من التوقعات (ليست
+  تحذيرات رسمية)، كل نوع بمفتاحه.
+- **شاشة «مدني»**: مدنك المفضلة بطاقات حية بساعتها المحلية.
+- **القمر ومواقيت الصلاة** في الرئيسية: طور القمر وإضاءته، ومواقيت
+  حسابية (فجر 18°، عشاء 17°، عصر قياسي) بعدّ تنازلي للصلاة القادمة.
+- **ثيمات خلفية** من «المزيد»: حيّ حسب الطقس، فجر ذهبي، ليل نجمي،
+  بحري، صحراوي جزائري، أخضر وزاري.
+- **رادار مطر متحرك** على الخريطة بتشغيل وشريط زمني.
+- **نصائح اليوم**: لباس، قيادة، رياضة، سقي، تجفيف غسيل — من البيانات.
+- **بطاقة مشاركة** فنية بصورة طقس مدينتك وحقوق المصمم (زر المشاركة
+  بجانب نجمة المفضلة في الرئيسية).
+- **بحث صوتي** بالعربية والإنجليزية والفرنسية (زر الميكروفون في البحث)
+  وبحث مكتوب يجد الدولة والولاية والدائرة والبلدية والقرية مع نوع كل
+  نتيجة وتسلسلها.
+- **صوت الجو**: زر مكبر الصوت في أعلى الرئيسية (يعمل افتراضياً بصوت
+  معتدل، يتوقف عند مغادرة التطبيق).
+- شريط تنقل سفلي: الرئيسية / مدني / الخريطة / المزيد، وشاشة بداية
+  جميلة، وتحديث إجباري تلقائي من GitHub.
 
 ## التنزيل / Download
 
 نزّل ملف `world-weather.apk` من أحدث إصدار (Releases) وثبّته. التطبيق يفحص
-التحديثات عند كل فتح ويحدّث نفسه إجبارياً عند توفر نسخة أحدث.
+التحديثات عند كل فتح وعند العودة إليه ويحدّث نفسه إجبارياً عند توفر
+نسخة أحدث.
 
-Download `world-weather.apk` from the latest Release and install it. The app
-checks for updates on launch and updates itself when a newer version exists.
+Download `world-weather.apk` from the latest Release and install it. The
+app checks for updates on launch and on resume and updates itself when a
+newer version exists.
 
 ## صيغة بصمة التحديث / Update fingerprint format
 
@@ -30,16 +62,20 @@ checks for updates on launch and updates itself when a newer version exists.
 إن وُجدت بصمة ولم تطابق الملف، رفض التطبيق التثبيت وطلب إعادة التنزيل.
 
 For each release: tag `vX.Y.Z` with a single asset named exactly
-`world-weather.apk`. Before installing, the app verifies the file's SHA-256
-from GitHub's asset `digest` (`sha256:<hex>`), or from a
+`world-weather.apk`. Before installing, the app verifies the file's
+SHA-256 from GitHub's asset `digest` (`sha256:<hex>`), or from a
 `SHA-256: <64 hex chars>` line in the release notes. A mismatch blocks
 installation.
 
 ## مصادر البيانات / Data sources
 
 - الطقس وجودة الهواء والبحث الجغرافي: [Open-Meteo](https://open-meteo.com) (CC BY 4.0)
-- الخريطة: © OpenStreetMap contributors (ODbL) — أسماء الأماكن: Nominatim
-- صور القمر الصناعي: Esri World Imagery — رادار المطر: RainViewer
+- بحث الأماكن الصغيرة (بلديات وقرى) وأسماء الأماكن: Nominatim /
+  © OpenStreetMap contributors (ODbL) — تغطية القرى حسب ما هو مرسوم
+  في OpenStreetMap، فقد تغيب قرية غير مرسومة فيه.
+- الخريطة: © OpenStreetMap contributors (ODbL) — صور القمر الصناعي:
+  Esri World Imagery — رادار المطر: RainViewer
+- أصوات الجو والخلفيات والمعالم: أصلية مولّدة ومرسومة داخل التطبيق.
 
 ## المصمم / Designer
 
