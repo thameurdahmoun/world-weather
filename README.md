@@ -15,6 +15,27 @@ sounds that follow rain/wind/snow/thunder intensity, hourly and 14-day
 forecasts, air quality, animated rain radar, moon phase, prayer times set automatically for the selected place, the complete Holy Quran as embedded text with recitation by every reciter in the source and offline downloads, and both Gregorian and Hijri dates.
 
 
+## الجديد في v1.5.4 — القرآن كما في برنامج المديرية / New in v1.5.4
+
+- **محرك تلاوة برنامج المديرية نفسه**: بعد بقاء الصوت مرتين عند
+  بداية القراءة في v1.5.3، نُقل تصميم قرآن المديرية كما هو بدل
+  محرك الرفيق المختلف: تُنزَّل الآيات القادمة مسبقاً إلى كاش
+  التطبيق، ويُشغَّل الحالي والتالي فقط مسلسلين
+  بـ`setNextMediaPlayer` وهي مهيأة محلياً فيبدأ صوت التالية لحظة
+  انتهاء الحالية بلا فجوة، والبسملة ملف محلي فقط بصوت القارئ
+  تُسبق قبل الآية الأولى وإن تعذّر ملفها بدأت التلاوة من الآية
+  الأولى دون خطأ ودون تكرار. لا قائمة مصادر كاملة ولا سلسلة
+  بدائل تعيد البدء من أول السورة عند أي عثرة — مسار بدء واحد،
+  وخطأ يوقف ويُعلم بزر إعادة محاولة بيد المستخدم.
+- بقيت ميزات الرفيق: 176 مقرئاً، تفسير ثلاث لغات، مصحف مدني
+  604 صفحات تتقلب مع الصوت، تحميل دون إنترنت، سرعة وتكرار
+  وإشعار تحكم وتركيز صوت. مقرئو سورة-سورة بملف واحد وتظليل
+  تقديري كما قبل، لأن لا مقابل لهم في المديرية.
+
+Quran playback now uses the directorate app's exact design:
+prefetch to cache, current+next chained with setNextMediaPlayer,
+local-only basmala, one start path with no fallback restarts.
+
 ## الجديد في v1.5.3 — الرفيق: تناسق الصوت والكتابة والمصحف المدني / New in v1.5.3
 
 - **الصوت والكتابة متناسقان**: أُصلح انفصال التظليل عن الصوت الذي
