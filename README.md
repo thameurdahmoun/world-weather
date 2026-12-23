@@ -15,6 +15,27 @@ sounds that follow rain/wind/snow/thunder intensity, hourly and 14-day
 forecasts, air quality, animated rain radar, moon phase, prayer times set automatically for the selected place, the complete Holy Quran as embedded text with recitation by every reciter in the source and offline downloads, and both Gregorian and Hijri dates.
 
 
+## الجديد في v1.5.5 — إصلاح تداخل الآيات وتناسق التظليل / New in v1.5.5
+
+- فيديو من هاتف djo بعد v1.5.4 أظهر الآيات تتداخل صوتاً من
+  أول ثانية (بسملة وآية أولى معاً، ثم كل آية تبدأ بعد نحو
+  ثانية من سابقتها) والتظليل يقفز خلفها. السبب: ضبط سرعة
+  التلاوة على المشغّل التالي وهو مهيأ لم يبدأ بعد كان يبدأ
+  صوته فوراً في أندرويد فوق الآية الجارية عند كل تسلسل؛
+  برنامج المديرية لا يضبط سرعة أصلاً. الآن لا تُضبط السرعة
+  إلا على مشغّل يعمل فعلاً بعد بدئه، فصوت واحد من أول
+  ضغطة وبسملة مرة واحدة وانتقال آية لآية متصل بلا تداخل.
+- التظليل بآلية المديرية كما هي: على البسملة/الآية عند
+  الطلب، وينتقل بحدث التقدم في لحظة انتقال الصوت نفسها،
+  ويقلب صفحة المصحف معه. حُذفت طبقة مراقبة الموضع التي
+  أضيفت فوق تصميم المديرية في v1.5.3.
+
+Fixes overlapping ayah audio shown in a phone video after
+v1.5.4: setting playback speed on the prepared next player
+started it immediately over the current ayah. Speed is now
+applied only to a player that is actually playing, and
+highlighting follows the directorate app's advance event.
+
 ## الجديد في v1.5.4 — القرآن كما في برنامج المديرية / New in v1.5.4
 
 - **محرك تلاوة برنامج المديرية نفسه**: بعد بقاء الصوت مرتين عند
