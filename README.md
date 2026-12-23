@@ -15,6 +15,48 @@ sounds that follow rain/wind/snow/thunder intensity, hourly and 14-day
 forecasts, air quality, animated rain radar, moon phase, prayer times set automatically for the selected place, the complete Holy Quran as embedded text with recitation by every reciter in the source and offline downloads, and both Gregorian and Hijri dates.
 
 
+## الجديد في v1.7.0 — طقس حقيقي لأي مكان وتسع إضافات إسلامية / New in v1.7.0
+
+- **طقس حقيقي حسب أي اختيار**: كل اختيار (بحث دولة/ولاية/دائرة/
+  بلدية/قرية، GPS، نقطة خريطة، مدينة مفضلة) يجلب طقسه الحي من
+  Open-Meteo بإحداثياته هو ومنطقته الزمنية هو، ولا تبقى بيانات
+  مدينة سابقة تحت اسم جديدة أبداً؛ عند انقطاع النت يظهر محفوظ
+  المكان نفسه موسوماً بوقت تحديثه، والصلاة والودجتات والإشعارات
+  تتبع المكان المختار فوراً.
+- **آية اليوم وحديث اليوم** بطاقة ذهبية في الرئيسية بتوقيت
+  المكان المختار، وبطاقة آية مصممة للمشاركة/الخلفية.
+- **بحث في القرآن بالكلمة** ومعاني كلمات مختصرة بضغط الكلمة
+  (موسومة أنها من إعداد التطبيق)، و**سبحة إلكترونية** بعدّاد
+  واهتزاز، و**أدعية مأثورة مصنفة** بمصادرها.
+- **ودجتات جديدة** للشاشة الرئيسية: الصلاة القادمة بعدّ
+  تنازلي حي، آية اليوم، ورد اليوم وتقدم الختمة وآخر موضع —
+  تتبع المكان المختار ومنطقته الزمنية ولغتك وموضع قراءتك،
+  وتتحدث عند تبديل أيٍّ منها (المزيد ← ودجتات جديدة).
+- **ثيمات مصحف**: ستة ألوان ورق وإطارات (كلاسيكي ذهبي، أخضر
+  وزاري، ليلي، أسود ذهبي، ورق عتيق، سماوي أبيض) لصفحات
+  المصحف المدني، اختيار محفوظ ونص مقروء بوضوح في كل ثيم
+  (المزيد ← ثيمات المصحف، أو من داخل المصحف نفسه).
+- **سماء الليلة**: طور قمر مرسوم بطوره الحقيقي وإضاءته وعمره،
+  كواكب ظاهرة محسوبة فلكياً لمكانك ووقتك (ارتفاع واتجاه وقدر
+  تقريبي)، وشفق وفجر فلكي/بحري/مدني لمدينتك — موسوم صراحة
+  أنه حساب فلكي تقريبي لا رصد مباشر (المزيد ← سماء الليلة).
+
+Real live weather for any chosen place (search, GPS, map point,
+favourite) from Open-Meteo with that place's own coordinates and
+time zone — never another city's data under a new name; offline
+shows that same place's saved data stamped with its update time.
+Plus nine Islamic additions: ayah & hadith of the day, designed
+ayah cards, Quran word search and tap-a-word meanings, electronic
+tasbih, categorised authentic duas, three new home-screen widgets
+(next-prayer countdown, ayah of the day, today's wird), six
+readable mushaf paper/frame themes, and Tonight's sky — moon
+phase, astronomically calculated visible planets and twilight
+for your city, labelled as an approximate calculation. Arabic,
+English and French throughout.
+
+**صُمم وطُوّر بواسطة دحمون ثامر** — الإدريسية، ولاية الجلفة، الجزائر.
+**Designed & developed by Dahmoun Thameur** — Idrissia, Djelfa, Algeria.
+
 ## الجديد في v1.6.0 — الحزمة التسعية ومتابعة القراءة / New in v1.6.0
 
 - **متابعة القراءة**: عند توقف التلاوة أو الخروج أو إغلاق
