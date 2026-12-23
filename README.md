@@ -15,6 +15,32 @@ sounds that follow rain/wind/snow/thunder intensity, hourly and 14-day
 forecasts, air quality, animated rain radar, moon phase, prayer times set automatically for the selected place, the complete Holy Quran as embedded text with recitation by every reciter in the source and offline downloads, and both Gregorian and Hijri dates.
 
 
+## الجديد في v1.6.0 — الحزمة التسعية ومتابعة القراءة / New in v1.6.0
+
+- **متابعة القراءة**: عند توقف التلاوة أو الخروج أو إغلاق
+  التطبيق يُحفظ موضعك بدقة (سورة وآية وصفحة وقارئ ووقت)،
+  وبطاقة «أكمل من حيث توقفت» أعلى تبويب القرآن تكمل من
+  الآية نفسها بضغطة واحدة، مع زر بدء من جديد.
+- **الأذكار** صباحاً ومساءً ونوماً واستيقاظاً وبعد الصلاة
+  بعدّاد لمس واهتزاز وتذكير، دون إنترنت.
+- **ختمة وورد يومي** وعلامات مرجعية وتذكير بالورد.
+- **تحفيظ**: تكرار آية أو مقطع بعدد ووقفة، وإخفاء النص
+  للاختبار وإظهاره بلمسة.
+- **أسماء الله الحسنى** 99 اسماً بمعانيها واسم اليوم في
+  الرئيسية، و**تقويم هجري** بمناسباته وعدّ تنازلي لرمضان
+  وإمساكية مدينتك (حسابي قد يختلف يوماً عن الرؤية).
+- **حاسبة زكاة** بالنصاب و2.5% وتنبيه الحول (تقديرية).
+- **تنبيه فلاحي** قبل ليلة صقيع أو موجة حر أو رياح قوية،
+  و**مقارنة مدينتين** جنباً لجنب، و**رسم بياني** للحرارة
+  والمطر 24 ساعة و14 يوماً.
+
+Resume reading from the exact ayah you stopped at, adhkar with
+counters, khatma wird and bookmarks, memorisation repeats with
+hidden text, the 99 Names with a name of the day, Hijri
+calendar with Ramadan countdown and imsakia, zakat calculator,
+farm frost/heat/wind alerts, two-city comparison and weather
+charts — in Arabic, English and French.
+
 ## الجديد في v1.5.5 — إصلاح تداخل الآيات وتناسق التظليل / New in v1.5.5
 
 - فيديو من هاتف djo بعد v1.5.4 أظهر الآيات تتداخل صوتاً من
