@@ -5,17 +5,98 @@
 أو مدينة، أو حدّد موقعك بـGPS، أو المس أي نقطة على خريطة العالم لترى
 طقسها — بخلفيات فوتوغرافية واقعية حسب حالة الطقس والوقت، وأصوات جو أصلية اختيارية تتبع شدة
 المطر والرياح والثلج والرعد، وتوقعات ساعية و14 يوماً، وجودة هواء،
-ورادار مطر متحرك، والقمر ومواقيت الصلاة، والتاريخين الميلادي والهجري.
+ورادار مطر متحرك، والقمر ومواقيت صلاة تضبط آلياً حسب المكان المحدد، والقرآن الكريم كاملاً نصاً مضمّناً وتلاوة بكل مقرئي المصدر مع تحميل دون إنترنت، والتاريخين الميلادي والهجري.
 
 A professional Android weather app for **every country on Earth** in
 Arabic, English and French: search a country, province, district,
 municipality, village or city, use GPS, or tap anywhere on the world
 map — with realistic photographic backgrounds by weather and time, optional original weather
 sounds that follow rain/wind/snow/thunder intensity, hourly and 14-day
-forecasts, air quality, animated rain radar, moon phase and prayer
-times, and both Gregorian and Hijri dates.
+forecasts, air quality, animated rain radar, moon phase, prayer times set automatically for the selected place, the complete Holy Quran as embedded text with recitation by every reciter in the source and offline downloads, and both Gregorian and Hijri dates.
 
-## الجديد في v1.4.0 — الحزمة العالمية / New in v1.4.0 — Global bundle
+
+## الجديد في v1.5.0 — القرآن والصلاة الآلية والأعلام / New in v1.5.0 — Quran, automatic prayer & flags
+
+- **القرآن الكريم** في تبويب سفلي وحده «القرآن» بشارة «جديد»: النص
+  العثماني الكامل 114 سورة و6236 آية مضمّناً داخل التطبيق من مشروع
+  **Tanzil** (رخصة CC BY 3.0، حرفياً مع ذكر المصدر) ويعمل بلا إنترنت
+  دائماً بخط Amiri Quran الواضح بالتشكيل. بحث سورة، أو اكتب `2:255`
+  في بحث القائمة، أو زر بحث الآية داخل السورة برقمها.
+- **كل مقرئي المصدر**: 176 إصداراً صوتياً عربياً من AlQuran Cloud /
+  Islamic Network CDN (28 آية-آية و148 سورة-سورة) في قائمة قابلة
+  للبحث من بطاقة القارئ أعلى «القرآن» — ماهر المعيقلي افتراضياً،
+  ومعه العفاسي وعبد الباسط والحصري والمنشاوي والسديس والشريم وكل
+  الباقين المتاحين في المصدر. لا ندّعي كل مقرئي العالم.
+- **تلاوة متصلة بلا تقطيع**: عند مقرئي آية-آية يُحضَّر صوت الآية
+  التالية مسبقاً ويُربط بالمشغّل الحالي (`setNextMediaPlayer`)، مع
+  تظليل ذهبي يمشي آية آية وتمرير تلقائي، وبسملة مزخرفة أول كل سورة
+  عدا الفاتحة والتوبة تُتلى ضمن صوت الآية الأولى حيث يوفرها المصدر.
+  تشغيل/إيقاف/التالي/السابق/تكرار آية أو سورة/سرعة/حجم خط، ولمس أي
+  آية يبدأ منها، وآخر موضع يُحفظ ويُستأنف من زر «استئناف القراءة».
+  عند مقرئي سورة-سورة التظليل تقديري حسب تقدم الملف.
+- **تحميل دون إنترنت**: زر تحميل كل سورة في قارئها، و«التحميلات» أعلى
+  «القرآن» لتحميل المصحف كاملاً بصوت القارئ المختار مع تقدير الحجم
+  قبل البدء (تقريباً 1.44GB عند 128kbps و720MB عند 64kbps لتلاوة
+  ~25 ساعة)، تقدم وإلغاء واستئناف من ملفات `.part` بطلب Range،
+  وإدارة/حذف كل سورة أو الكل مع الحجم. بعد التحميل تعمل التلاوة
+  والتظليل بلا إنترنت تماماً من ملفات التطبيق الداخلية بلا إذن
+  تخزين. بلا إنترنت وبلا تحميل يبقى النص كاملاً ورسالة تشرح التحميل.
+  ملاحظة مصدر: آية واحدة (العالمية 3484) ناقصة في ملفات المنشاوي
+  128kbps عند المصدر؛ التطبيق يتجاوزها للآية التالية بلا توقف.
+- **الصلاة الآلية حسب المكان**: المواقيت والعدّ التنازلي وتنبيهات
+  الصلاة والقبلة تتبع تلقائياً المدينة/المكان المحدد (بحث أو GPS أو
+  مفضلة أو نقطة خريطة) بإحداثياته ومنطقته الزمنية، وتتحدث فور تبديل
+  المكان وتعيد جدولة التنبيهات. طريقة الحساب آلية حسب بلد المكان
+  (الجزائر فجر 18° وعشاء 17°، وطرق مصر ومكة وكراتشي ودبي والكويت
+  وقطر وتركيا وطهران والجعفري وفرنسا وروسيا وسنغافورة وISNA ورابطة
+  العالم الإسلامي) مع إظهار المكان والطريقة في بطاقة الصلاة، وخيار
+  يدوي للطريقة ومذهب العصر وتعديل دقائق لكل صلاة في «المزيد ←
+  الأذان والقبلة». محسوبة وقد تختلف دقيقة عن الرسمية.
+- **اللغة بالأعلام**: علم الجزائر للعربية وعلم فرنسا للفرنسية وعلم
+  بريطانيا للإنجليزية مع اسم اللغة في «المزيد ← اللغة والوحدات»،
+  واختصار علم واضح أعلى «الطقس» يفتح اختيار اللغة، والتبديل فوري
+  مع RTL/LTR.
+- **خط Droid Arabic Kufi** خط الواجهة العربية الأساسي في كل الشاشات
+  (Apache License 2.0)، ونص القرآن بخط Amiri Quran (SIL OFL 1.1)
+  لوضوح الآيات بالتشكيل. كل الأيقونات ملونة جميلة بتدرجات داخل
+  رقائق ملونة في التنقل والإعدادات والتفاصيل والقرآن والصلاة.
+- **حقوق المطوّر محسّنة**: بطاقة ذهبية فاخرة بصورة المصمم كما هي دون
+  تعديل في «عن المصمم» وتذييل «الطقس» و«المزيد» وقسم القرآن، مع
+  الاسم والهاتف والعنوان والمهنة ومكان العمل وأزرار اتصال بالمصمم
+  ومشاركة التطبيق في «عن المصمم».
+- كل ميزات v1.4.0 باقية، ثلاث لغات لواجهة التطبيق (نص القرآن عربي
+  دائماً)، تحديث إجباري GitHub باقٍ.
+
+- **Holy Quran** in its own bottom tab with a New badge: complete
+  Uthmani text, 114 surahs and 6236 ayahs, embedded from the Tanzil
+  Project (CC BY 3.0, verbatim with attribution), always offline in
+  clear Amiri Quran type. Search a surah, type `2:255`, or use the
+  ayah search inside a surah.
+- **Every reciter in the source**: 176 Arabic audio editions from the
+  AlQuran Cloud / Islamic Network CDN (28 ayah-by-ayah, 148
+  surah-by-surah) in a searchable picker; Maher Al-Muaiqly by default.
+- **Continuous recitation**: next-ayah audio is preloaded and chained
+  with `setNextMediaPlayer`, golden highlight follows ayah by ayah
+  with gentle auto-scroll, decorative basmala except Al-Fatiha and
+  At-Tawba, repeat ayah/surah, speed, font size, tap-to-play and
+  resume. Surah-mode highlight is estimated from file progress.
+- **Offline downloads**: per-surah download and whole-Quran download
+  for one reciter with an upfront size estimate (about 1.44 GB at
+  128 kbps, 720 MB at 64 kbps), progress, cancel and Range resume,
+  manage/delete with sizes, internal files with no storage permission.
+- **Automatic prayer by place**: times, countdown, alerts and Qibla
+  follow the selected place and its timezone; calculation method is
+  automatic by country (Algeria Fajr 18°, Isha 17°) with manual
+  method, Asr madhab and per-prayer minute adjustments in
+  More → Adhan & Qibla. Calculated; may differ by a minute.
+- **Language flags**: Algeria for Arabic, France for French, United
+  Kingdom for English in More → Language & units, plus a flag shortcut
+  on Weather. **Droid Arabic Kufi** (Apache 2.0) is the Arabic UI
+  font; Quran text uses Amiri Quran (SIL OFL 1.1). All icons are
+  coloured gradient chips, and designer rights use an elegant golden
+  card with call/share actions.
+
+## السابق في v1.4.0 — الحزمة العالمية / New in v1.4.0 — Global bundle
 
 - **المطر بالدقيقة** في «الطقس» قبل الساعات القادمة: «يبدأ المطر بعد X
   دقيقة / يتوقف في HH:MM / لا مطر في الساعتين القادمتين» مع منحنى
@@ -168,7 +249,7 @@ times, and both Gregorian and Hijri dates.
   نتيجة وتسلسلها.
 - **صوت الجو**: زر مكبر الصوت في أعلى «الطقس» (صامت افتراضياً في
   v1.3.0، ويتوقف عند مغادرة التطبيق).
-- شريط تنقل سفلي: الطقس / مدني / الخريطة / المزيد، وشاشة بداية
+- شريط تنقل سفلي: الطقس / القرآن / مدني / الخريطة / المزيد، وشاشة بداية
   جميلة، وتحديث إجباري تلقائي من GitHub.
 
 ## التنزيل / Download
@@ -206,6 +287,9 @@ installation.
   في OpenStreetMap، فقد تغيب قرية غير مرسومة فيه.
 - الخريطة: © OpenStreetMap contributors (ODbL) — صور القمر الصناعي:
   Esri World Imagery — رادار المطر: RainViewer
+- نص القرآن: [Tanzil Project](https://tanzil.net) — نص عثماني v1.1 وبيانات وصفية، رخصة Creative Commons Attribution 3.0، منسوخ حرفياً دون تغيير مع ذكر المصدر؛ ملف الرخصة داخل التطبيق `assets/quran/TANZIL-LICENSE.txt`.
+- صوت القرآن: AlQuran Cloud / Islamic Network CDN (`cdn.islamic.network`) — بث وتحميل آية-آية وسورة-سورة من مصدره المفتوح للتكامل في التطبيقات؛ الحقوق لأصحاب التلاوات والمصدر.
+- خط Droid Arabic Kufi: Apache License 2.0 — خط Amiri Quran: SIL Open Font License 1.1؛ ملفا الرخصة داخل التطبيق في `assets/fonts/licenses/`.
 - أصوات الجو وصوت تنبيه الصلاة الهادئ والخلفيات والمعالم: أصلية مولّدة ومرسومة لهذا التطبيق، لا تسجيلات محمية. النشرة الصوتية بمحرك صوت الهاتف وبوصلة القبلة بحساساته.
 
 ## المصمم / Designer
