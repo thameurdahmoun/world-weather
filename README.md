@@ -15,7 +15,66 @@ sounds that follow rain/wind/snow/thunder intensity, hourly and 14-day
 forecasts, air quality, animated rain radar, moon phase and prayer
 times, and both Gregorian and Hijri dates.
 
-## الجديد في v1.3.0 — تصميم واقعي احترافي / New in v1.3.0 — Realistic professional design
+## الجديد في v1.4.0 — الحزمة العالمية / New in v1.4.0 — Global bundle
+
+- **المطر بالدقيقة** في «الطقس» قبل الساعات القادمة: «يبدأ المطر بعد X
+  دقيقة / يتوقف في HH:MM / لا مطر في الساعتين القادمتين» مع منحنى
+  للساعتين من بيانات Open-Meteo كل 15 دقيقة (`minutely_15`) واستكمال
+  خطي بين النقاط. صدقاً: النماذج الدقيقة 15 دقيقة تغطي أمريكا الشمالية
+  وأجزاء من أوروبا الوسطى، وخارجها تُستكمل القيم من التوقعات الساعية،
+  فالدقة تقريبية لا راداراً لحظياً.
+- **طبقات الخريطة** في «الخريطة» بشريط أزرار: قمر صناعي (صورة أرض Esri،
+  ليست غيوماً حية)، رادار مطر RainViewer الماضي المتحرك، وغيوم متوقعة
+  وحرارة ملوّنة ورياح بأسهم وعواصف رعدية متوقعة من شبكة نقاط توقعات
+  Open-Meteo حول مركز الخريطة. ليست صواعق حية — والواجهة تقول ذلك —
+  لأن قمر RainViewer الصناعي العام توقف/قُيّد من 2026-01-01. لمس أي
+  نقطة وGPS والبحث باقية.
+- **تنبيهاتي** في «المزيد ← الإشعارات ← تنبيهاتي»: قواعدك أنت (حرارة
+  أقل/أكثر من قيمة، احتمال مطر فوق نسبة، رياح فوق سرعة، مطر متوقع قبل
+  وقت خروجك) تُفحص مع إشعارات الخلفية دون تكرار للقاعدة في اليوم نفسه.
+  محسوبة من التوقعات، ليست تحذيرات رسمية.
+- **مؤشرات الحياة** في «الطقس»: قيادة ورياضة وجري وزراعة وري وبحر وصيد
+  بدرجة وسبب من البيانات الحقيقية. البحر من Open-Meteo Marine (ارتفاع
+  الموج وفترته وحرارة الماء) حيث يتوفر، وبعيداً عن الساحل يُقال بصدق
+  إنه غير متاح. لا نصائح طبية.
+- **طقس الطريق والسفر** في «مدني»: انطلاق ووجهة من البحث/المفضلة، نقاط
+  على الخط المستقيم بينهما (تقدير لا مسار طرق فعلي) بطقس كل نقطة ووقت
+  وصول من مدة رحلة تختارها، ومدن رحلة بفروق توقيتها عن مدينتك.
+- **الأذان والقبلة**: تنبيه عند كل صلاة تفعّله لكل صلاة أو الكل من
+  «المزيد ← الأذان والقبلة» (وبطاقة القمر والصلاة في «الطقس»)، بصوت
+  تنبيه هادئ **أصلي مولّد لهذا التطبيق** (لا تسجيل أذان محمي) أو صوت
+  إشعار الهاتف، وإعادة جدولة عند فتح التطبيق وبعد إقلاع الهاتف. بوصلة
+  قبلة حية بحساسات الهاتف مع درجة اتجاه رقمية من مدينتك، ورسالة صادقة
+  عند غياب الحساس. المواقيت حسابية وقد تختلف دقيقة عن الرسمية.
+- **نشرة صوتية ومثل هذا اليوم** في «الطقس»: زر «استمع لنشرة اليوم» يقرأ
+  ملخص مدينتك بلغة الواجهة بمحرك صوت هاتفك (إن توفرت لغته عليه) مع
+  إيقاف، وبطاقة «مثل هذا اليوم» من أرشيف Open-Meteo التاريخي: العام
+  الماضي ومقارنة اليوم به وبمتوسط سنوات متاحة، مخزّنة مؤقتاً.
+- كل ميزات v1.3.0 باقية، ثلاث لغات، حقوق المصمم وصورته كما هي، تحديث
+  إجباري GitHub.
+
+- **Minute rain** on Weather: starts-in / stops-at / no rain in two
+  hours from Open-Meteo 15-minute data with linear interpolation;
+  outside fine-model regions values are interpolated from hourly data,
+  so timing is approximate, not live radar.
+- **Map layers**: Esri land imagery (not live clouds), past RainViewer
+  rain radar, and forecast clouds / coloured temperature / wind arrows /
+  forecast thunderstorms from an Open-Meteo grid — not live lightning.
+- **My alerts** (More → Notifications): your own rules, checked in the
+  background once per rule per day; computed, not official warnings.
+- **Life indices**: driving, sport, farming and sea/fishing scores with
+  reasons; sea from Open-Meteo Marine where available, honestly marked
+  unavailable inland. No medical advice.
+- **Road & travel weather** in My Cities: straight-line points (an
+  estimate, not a real road route) with arrival weather and city clocks.
+- **Adhan & Qibla**: per-prayer alerts with an original calm sound made
+  for this app (no protected recording) or the phone notification sound,
+  rescheduled on open and after boot; live Qibla compass from phone
+  sensors with a numeric bearing. Prayer times are calculated.
+- **Voice bulletin & on-this-day**: spoken summary via your phone's TTS
+  voice, and last-year/average comparison from the Open-Meteo Archive.
+
+## السابق في v1.3.0 — تصميم واقعي احترافي / New in v1.3.0 — Realistic professional design
 
 - **واجهة واقعية افتراضية**: خلفية فوتوغرافية كاملة الشاشة تتغير حسب
   الحالة والوقت (صافي نهار/ليل، غائم، مطر، ثلج، ضباب، عاصفة، غروب قرب
@@ -141,13 +200,13 @@ installation.
 
 ## مصادر البيانات / Data sources
 
-- الطقس وجودة الهواء والبحث الجغرافي: [Open-Meteo](https://open-meteo.com) (CC BY 4.0)
+- الطقس والمطر كل 15 دقيقة وشبكة طبقات الخريطة والبحر والأرشيف التاريخي وجودة الهواء والبحث الجغرافي: [Open-Meteo](https://open-meteo.com) (CC BY 4.0) — بيانات البحر تقريبية قرب الساحل وليست للملاحة، والأرشيف إعادة تحليل تاريخية.
 - بحث الأماكن الصغيرة (بلديات وقرى) وأسماء الأماكن: Nominatim /
   © OpenStreetMap contributors (ODbL) — تغطية القرى حسب ما هو مرسوم
   في OpenStreetMap، فقد تغيب قرية غير مرسومة فيه.
 - الخريطة: © OpenStreetMap contributors (ODbL) — صور القمر الصناعي:
   Esri World Imagery — رادار المطر: RainViewer
-- أصوات الجو والخلفيات والمعالم: أصلية مولّدة ومرسومة داخل التطبيق.
+- أصوات الجو وصوت تنبيه الصلاة الهادئ والخلفيات والمعالم: أصلية مولّدة ومرسومة لهذا التطبيق، لا تسجيلات محمية. النشرة الصوتية بمحرك صوت الهاتف وبوصلة القبلة بحساساته.
 
 ## المصمم / Designer
 
