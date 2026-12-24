@@ -15,6 +15,32 @@ sounds that follow rain/wind/snow/thunder intensity, hourly and 14-day
 forecasts, air quality, animated rain radar, moon phase, prayer times set automatically for the selected place, the complete Holy Quran as embedded text with recitation by every reciter in the source and offline downloads, and both Gregorian and Hijri dates.
 
 
+## الجديد في v1.10.0 — ملاحة الرفيق / New in v1.10.0
+
+- **ملاحة الرفيق** (القائمة ← الطقس، وزر في الخريطة): شاشة قيادة
+  كاملة بخريطة مائلة تدور مع اتجاه السير وسيارة أسفل المنتصف
+  وطريق عريض، مساعد مسارات عند التقاطعات والمخارج إن أعطتها
+  بيانات التوجيه، لوحة انعطاف وعدادات سرعة GPS حية ومسافة
+  ووقت وساعة وصول، ووضع ليلي للقيادة وشاشة تبقى مستيقظة.
+- وجهة ومحطات متعددة وبدائل أسرع/أقصر وتجنب طرق سريعة/رسوم/
+  عبارات إن سمح المصدر، وأماكن قريبة على الطريق (وقود ومساجد
+  ومطاعم ومواقف من OpenStreetMap) بمسافة وانحراف تقريبي، وصوت
+  بكل تعليمة بلغة التطبيق. دون إنترنت تستمر القيادة فوق الخريطة
+  المحملة بالمسار المحفوظ؛ إعادة الحساب عند الانحراف تحتاج نت.
+- حد السرعة يظهر فقط إن جاء من البيانات، ولا حد مخترع.
+- **أُصلح**: لا شيء معلن عدا تطوير الملاحة.
+
+- **Al-Rafiq navigation** (drawer → Weather, and a map button):
+  full driving screen with tilted heading-up map, lane assistant
+  where routing data provides lanes, turn panel, live GPS speed,
+  remaining distance/ETA, night driving mode and keep-awake.
+- Multi-stop trips, fastest/shortest alternatives, avoid
+  motorways/tolls/ferries where supported, nearby fuel/mosques/
+  restaurants/parking from OpenStreetMap, and voice for everything.
+  Offline driving continues on downloaded maps with the saved route;
+  recalculation after leaving the route needs internet.
+- Speed limit is shown only when the data provides it.
+
 ## الجديد في v1.9.1 — خرائط دون إنترنت وملاحة بالصوت وتحديث اختياري / New in v1.9.1
 
 - **خرائط دون إنترنت** (القائمة ← الطقس، وزر في الخريطة): حمّل
