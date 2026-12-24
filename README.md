@@ -15,6 +15,28 @@ sounds that follow rain/wind/snow/thunder intensity, hourly and 14-day
 forecasts, air quality, animated rain radar, moon phase, prayer times set automatically for the selected place, the complete Holy Quran as embedded text with recitation by every reciter in the source and offline downloads, and both Gregorian and Hijri dates.
 
 
+## الجديد في v1.8.1 — قائمة جانبية بالدروبوكس / New in v1.8.1
+
+- **قائمة جانبية منزلقة** تفتح بزر القائمة في الأعلى أو بالسحب من
+  حافة البداية، بأخضر وزاري وذهبي، وفيها **كل قسم دروبوكس لوحده**
+  بأيقونته الملوّنة: الطقس، تنبيهات الطقس، القرآن الكريم، الرفيق
+  الإسلامي، الإعدادات — وكل ميزة في التطبيق تصل منها بمسار واحد.
+- الدروبوكس المفتوح **يبقى مفتوحاً** عند إعادة فتح القائمة وبعد
+  إعادة تشغيل التطبيق، وموضع تمرير القائمة والعنصر المختار محفوظان.
+- أعلى القائمة شعار الرفيق ومدينتك وحرارتها موسومة حية أو محفوظة
+  بوقتها، تتبدل فوراً عند تبديل المكان، وأسفلها حقوق المصمم وصورته.
+- الشريط السفلي باقٍ للوصول السريع (الرئيسية/القرآن/مدني/الخريطة/
+  المزيد)، و«المزيد» باقٍ كما هو وعناصر الإعدادات في القائمة تفتحه
+  ممرّراً لقسمها.
+
+- **Side drawer with dropdowns**: open it from the top menu button or
+  by swiping from the start edge. Each section is its own dropdown —
+  Weather, Weather alerts, Holy Quran, Islamic companion, Settings —
+  and every feature is reachable from it. Open dropdowns, scroll
+  position and the selected item survive reopening and app restarts.
+  The header shows your city and its temperature labelled live or
+  saved; the bottom bar and More screen remain as they were.
+
 ## الجديد في v1.8.0 — حزمة طقس تسعية وترتيب وفتح أجمل / New in v1.8.0
 
 - **تنبيه الغبار والعواصف الرملية** و**الأمطار الغزيرة والوديان**:
