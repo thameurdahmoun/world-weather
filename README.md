@@ -15,6 +15,36 @@ sounds that follow rain/wind/snow/thunder intensity, hourly and 14-day
 forecasts, air quality, animated rain radar, moon phase, prayer times set automatically for the selected place, the complete Holy Quran as embedded text with recitation by every reciter in the source and offline downloads, and both Gregorian and Hijri dates.
 
 
+## الجديد في v1.9.0 — تسع ميزات جميلة / New in v1.9.0
+
+- **القبلة بالكاميرا** (القائمة ← الرفيق الإسلامي): سهم ذهبي فوق
+  معاينة الكاميرا يوجّه للقبلة مع المسافة لمكة، إذن كاميرا عند
+  الاستعمال فقط وبوصلة بديلة عند الرفض؛ و**المساجد القريبة** من
+  OpenStreetMap حول مكانك على خريطة وقائمة مسافة واتجاه.
+- **رصد الهلال**: عمر وإضاءة وارتفاع عند الغروب وفرصة رؤية مساء
+  اليوم من إحداثيات مكانك، حساب فلكي تقريبي لا إعلان رسمي.
+- **أسماء إسلامية ومعانيها**: 480 اسماً مضمّنة دون إنترنت ببحث
+  وتصنيف ومفضلة وبطاقة مشاركة بحقوق المصمم.
+- **حاسبة العمر والمناسبات**: عمر هجري/ميلادي وتحويل تاريخين
+  ومناسبات عائلية محفوظة بالتاريخين وعدّ تنازلي.
+- **الساعة الذهبية للتصوير** و**السقي والحديقة** (القائمة ←
+  الطقس): أحسن وقت صورة وقوس شمس، وتوصية سقي اليوم/غداً تقديرية.
+- **الزلازل القريبة** (القائمة ← تنبيهات الطقس): آخر هزات USGS
+  حول مكانك بقوتها وعمقها ومسافتها، معلومة لا تحذير رسمي.
+- **خلفية هاتف من الرفيق** و**وضع كبار السن** (القائمة ←
+  الإعدادات): خلفية بطقس مدينتك وآية اليوم تثبّتها بضغطة، وخط
+  أكبر وأزرار أوسع في التطبيق كله بمفتاح واحد.
+
+- **Nine beautiful additions**: qibla by camera (permission only on
+  use, compass fallback) and nearby mosques from OpenStreetMap;
+  crescent watching (approximate calculation, not an official
+  announcement); 480 offline Islamic names with meanings; age &
+  occasions in both calendars; golden-hour photography; watering &
+  garden advice; nearby USGS earthquakes (information, not an
+  official warning); an Al-Rafiq phone wallpaper with your city
+  weather and the ayah of the day; and a senior mode with larger
+  text and wider touch targets across the whole app.
+
 ## الجديد في v1.8.1 — قائمة جانبية بالدروبوكس / New in v1.8.1
 
 - **قائمة جانبية منزلقة** تفتح بزر القائمة في الأعلى أو بالسحب من
