@@ -2,18 +2,42 @@
 
 تطبيق أندرويد احترافي لأحوال الطقس في **كل دول العالم** بالعربية
 والإنجليزية والفرنسية: ابحث عن دولة أو ولاية أو دائرة أو بلدية أو قرية
-أو مدينة، أو حدّد موقعك بـGPS، أو المس أي نقطة على خريطة العالم لترى
-طقسها — بخلفيات فوتوغرافية واقعية حسب حالة الطقس والوقت، وأصوات جو أصلية اختيارية تتبع شدة
+أو مدينة، أو حدّد موقعك بـGPS لترى طقسها — بخلفيات فوتوغرافية واقعية حسب حالة الطقس والوقت، وأصوات جو أصلية اختيارية تتبع شدة
 المطر والرياح والثلج والرعد، وتوقعات ساعية و14 يوماً، وجودة هواء،
-ورادار مطر متحرك، والقمر ومواقيت صلاة تضبط آلياً حسب المكان المحدد، والقرآن الكريم كاملاً نصاً مضمّناً وتلاوة بكل مقرئي المصدر مع تحميل دون إنترنت، والتاريخين الميلادي والهجري.
+والقمر ومواقيت صلاة تضبط آلياً حسب المكان المحدد، والقرآن الكريم كاملاً نصاً مضمّناً وتلاوة بكل مقرئي المصدر مع تحميل دون إنترنت، والتاريخين الميلادي والهجري.
 
 A professional Android weather app for **every country on Earth** in
 Arabic, English and French: search a country, province, district,
-municipality, village or city, use GPS, or tap anywhere on the world
-map — with realistic photographic backgrounds by weather and time, optional original weather
+municipality, village or city, use GPS, — with realistic photographic backgrounds by weather and time, optional original weather
 sounds that follow rain/wind/snow/thunder intensity, hourly and 14-day
-forecasts, air quality, animated rain radar, moon phase, prayer times set automatically for the selected place, the complete Holy Quran as embedded text with recitation by every reciter in the source and offline downloads, and both Gregorian and Hijri dates.
+forecasts, air quality, moon phase, prayer times set automatically for the selected place, the complete Holy Quran as embedded text with recitation by every reciter in the source and offline downloads, and both Gregorian and Hijri dates.
 
+
+## الجديد في v1.11.0 — بلا خرائط ومصحف كامل الشاشة / New in v1.11.0
+
+- **أُزيل كل ما يخص الخرائط نهائياً**: تبويب الخريطة والرادار
+  والطبقات، الخرائط دون إنترنت وتحميلها، ملاحة الرفيق والوجهة
+  والسرعة، طقس الطريق، الخريطة المتحركة، وخريطة الولايات
+  والمساجد والزلازل. بقي GPS لاختيار مكان الطقس والصلاة،
+  والقبلة بالكاميرا، وطقس الولايات والمساجد والزلازل قوائم.
+  بيانات الخرائط القديمة تُنظّف عند أول فتح.
+- **تظليل القرآن مع كل القراء الـ176**: آية-آية بمحرك المديرية،
+  وسورة-سورة بتوقيتات آيات حقيقية من mp3quran.net تُتحقق من
+  مطابقة التسجيل قبل تطبيقها، والبسملة تُتلى وتُظلل وحدها.
+- **المصحف كامل الشاشة**: صفحة مدنية 604 صفحات من الحافة
+  للحافة كأن المصحف مفتوح، تقليب بالإصبع وتلقائي مع الصوت،
+  تظليل فوق الصفحة، وأدوات عابرة باللمس.
+- **أُصلح**: تظليل سورة-سورة كان تقديرياً فصار بتوقيتات حقيقية
+  حيث توفرت، وتباين التظليل في ثيم المصحف الليلي.
+
+- **All maps removed** (map tab, radar, offline maps, navigation,
+  route weather, animated/wilaya/mosque/earthquake maps); GPS place
+  picking, camera qibla and list views remain.
+- **Ayah highlighting for all 176 reciters**, with real ayah
+  timings from mp3quran.net for surah-by-surah editions after
+  verifying the recording matches.
+- **Full-screen Madani mushaf**, edge to edge, swipe and
+  audio-following page turns, highlight on the page.
 
 ## الجديد في v1.10.0 — ملاحة الرفيق / New in v1.10.0
 
