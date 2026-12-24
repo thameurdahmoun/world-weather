@@ -15,6 +15,55 @@ sounds that follow rain/wind/snow/thunder intensity, hourly and 14-day
 forecasts, air quality, animated rain radar, moon phase, prayer times set automatically for the selected place, the complete Holy Quran as embedded text with recitation by every reciter in the source and offline downloads, and both Gregorian and Hijri dates.
 
 
+## الجديد في v1.8.0 — حزمة طقس تسعية وترتيب وفتح أجمل / New in v1.8.0
+
+- **تنبيه الغبار والعواصف الرملية** و**الأمطار الغزيرة والوديان**:
+  شدة ووقت بداية وذروة وكميات من Open-Meteo (غبار وجسيمات ورياح
+  ورؤية ومطر)، بطاقة في الرئيسية عند وجودها وتفاصيل في
+  المزيد ← أدوات الطقس ← الغبار والأمطار الغزيرة، موسومة صراحة
+  أنها توقع لا تحذير رسمي ولا بديل عن تعليمات الحماية المدنية.
+- **تنبيه قبل الخروج**: وقت خروج يومي ومهلة تنبيه ووجهة اختيارية
+  من المفضلة، ينبه قبلها بمطر أو غبار أو صقيع أو رياح وماذا
+  تلبس وتأخذ (المزيد ← أدوات الطقس ← تنبيه قبل الخروج).
+- **خريطة حرارة ومطر متحركة** بمؤشر وقت وتشغيل/إيقاف وطبقات
+  حرارة ومطر وسحاب ساعة بساعة من شبكة توقع حقيقية موسومة أنها
+  نموذج توقع لا رصد ولا رادار.
+- **طقس ولايات الجزائر**: 58 ولاية ملونة بالحرارة أو المطر مع
+  بحث، وضغط ولاية يختار طقس عاصمتها الحقيقي.
+- **جودة الهواء وحبوب اللقاح**: مؤشرا AQI وPM2.5 وPM10 وغبار،
+  وحبوب لقاح فقط حيث توجد فعلاً في المصدر وتُخفى حيث لا توجد
+  بلا أرقام مخترعة، ونصيحة حساسية عامة لا تشخيص.
+- **طقس البحر والشواطئ**: أمواج ورياح وحرارة ماء وأفضل وقت
+  سباحة وصيد للمدن الساحلية من بيانات Marine، وداخلياً رسالة
+  صادقة غير متاح مع أقرب ساحل اختياري.
+- **ماذا ألبس اليوم** في الرئيسية: اقتراح كبار وصغار حسب الحرارة
+  المحسوسة والرياح والمطر والشمس، يتبدل بالمكان والوقت.
+- **نشرة أسبوعية مصممة** بصورة جميلة لطقس أسبوع مدينتك الحقيقي
+  مع حقوق المصمم وصورته، للمشاركة والحفظ.
+- **ترتيب وفتح أجمل**: الرئيسية مرتبة بالأهم أولاً، والمزيد
+  بمجموعتين واضحتين «أدوات الطقس» و«الرفيق الإسلامي» بشارة
+  «جديد» ومسار قصير لكل إضافة، وشاشة بداية سينمائية بخلفية
+  طقس مدينتك ووقتها وتحية باسمها دون انتظار شبكة.
+
+Nine weather additions, all following the place you choose with
+its own coordinates and time zone, live/saved labelled with the
+Open-Meteo source and update time in that place's clock: dust
+and heavy-rain/wadi alerts (forecasts, not official warnings),
+a before-you-go-out reminder with what to wear and take, an
+animated temperature/rain/cloud map from a real forecast grid,
+all 58 Algerian wilayas coloured by heat or rain, air quality
+and pollen only where the source truly has it, sea and beaches
+from Marine data with an honest inland message, "what should I
+wear today" for adults and children, and a designed weekly
+bulletin image with the designer's rights and photo. Home is
+ordered by importance, More is grouped into Weather tools and
+Islamic companion with "New" badges, and the opening is a
+cinematic splash following your city's cached weather and time
+with no network wait. Arabic, English and French throughout.
+
+**صُمم وطُوّر بواسطة دحمون ثامر** — الإدريسية، ولاية الجلفة، الجزائر.
+**Designed & developed by Dahmoun Thameur** — Idrissia, Djelfa, Algeria.
+
 ## الجديد في v1.7.0 — طقس حقيقي لأي مكان وتسع إضافات إسلامية / New in v1.7.0
 
 - **طقس حقيقي حسب أي اختيار**: كل اختيار (بحث دولة/ولاية/دائرة/
