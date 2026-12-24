@@ -15,6 +15,37 @@ sounds that follow rain/wind/snow/thunder intensity, hourly and 14-day
 forecasts, air quality, animated rain radar, moon phase, prayer times set automatically for the selected place, the complete Holy Quran as embedded text with recitation by every reciter in the source and offline downloads, and both Gregorian and Hijri dates.
 
 
+## الجديد في v1.9.1 — خرائط دون إنترنت وملاحة بالصوت وتحديث اختياري / New in v1.9.1
+
+- **خرائط دون إنترنت** (القائمة ← الطقس، وزر في الخريطة): حمّل
+  خريطة حول مدينتك (10/25/50/100 كم) أو مدينة تبحث عنها أو ولاية
+  أو الجزائر كلها، بحجم دقيق قبل التحميل وتقدم وإيقاف واستئناف
+  وحذف، ثم اعمل بها دون إنترنت سحباً وتكبيراً وموقع GPS وبحثاً في
+  أماكنك المحفوظة. المصدر Protomaps/OpenStreetMap (ODbL) —
+  © OpenStreetMap contributors.
+- **الملاحة للوجهة بالصوت** (القائمة ← الطقس): وجهة بالبحث أو
+  لمس الخريطة أو أماكنك، مسار حقيقي على الطرق للسيارة والمشي
+  (OSRM)، سرعة GPS الحية كم/سا كبيرة، مسافة متبقية ووقت وصول،
+  وإرشاد صوتي بكل تعليمة بلغة التطبيق، ويعمل المسار المحفوظ
+  والسرعة دون إنترنت (إعادة الحساب تحتاج نت).
+- **التحديث صار اختيارياً**: لا حجب للدخول أبداً؛ بطاقة تعرض
+  النسخة الجديدة والميزات المضافة والمصلحة ولك «حدّث الآن» أو
+  «لاحقاً» أو «تخطي هذه النسخة»، وفحص يدوي في حقوق المصمم.
+- **أُصلح**: لا شيء معلن في هذه النسخة عدا ما سبق.
+
+- **Offline maps** (drawer → Weather, and a button on the map):
+  download a map around your city (10/25/50/100 km), a searched
+  city, a wilaya, or all Algeria, with exact size first, progress,
+  pause/resume/delete, then use it offline with GPS and saved-place
+  search. Source: Protomaps/OpenStreetMap (ODbL).
+- **Voice navigation** (drawer → Weather): destination by search,
+  map tap or saved places, real road routes for car/walking (OSRM),
+  live GPS speed, remaining distance and arrival time, spoken
+  guidance in the app language; saved route and speed work offline.
+- **Updates are now optional**: entry is never blocked; a card shows
+  the new version with added/fixed features and Update now / Later /
+  Skip this version choices.
+
 ## الجديد في v1.9.0 — تسع ميزات جميلة / New in v1.9.0
 
 - **القبلة بالكاميرا** (القائمة ← الرفيق الإسلامي): سهم ذهبي فوق
