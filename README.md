@@ -13,6 +13,68 @@ sounds that follow rain/wind/snow/thunder intensity, hourly and 14-day
 forecasts, air quality, moon phase, prayer times set automatically for the selected place, the complete Holy Quran as embedded text with recitation by every reciter in the source and offline downloads, and both Gregorian and Hijri dates.
 
 
+## الجديد في v1.13.0 — الأذان الكامل / New in v1.13.0
+
+- **أذان كامل عند وقت كل صلاة** (القائمة الجانبية ← الرفيق
+  الإسلامي ← الأذان، بشارة «جديد»، وزر في شاشة الصلاة/القبلة):
+  يؤذن والتطبيق مغلق بمنبهات دقيقة أصلية، ويؤذن والهاتف صامت
+  بقناة صوت منبه، وحسب مكان الصلاة المختار وطريقة بلده، مع
+  إعادة جدولة فورية عند تبديل المكان/الطريقة وعند إقلاع الهاتف
+  وتغيير الوقت/المنطقة.
+- **اختيار نوع الأذان** من أصوات حقيقية مضمّنة تعمل دون
+  إنترنت مع معاينة استماع لكل نوع: مكي (الحرم المكي)، مدني
+  (المسجد النبوي)، مغربي (مسجد الحسن الثاني بالدار البيضاء)،
+  شامي (صباح فخري)، كلاسيكي، أذان قصير (عاقب عزيز)، وأذان
+  فجر خاص بصيغة «الصلاة خير من النوم»، إضافة إلى الصوت الهادئ
+  الأصلي وصوت إشعار النظام. التسجيلات من Wikimedia Commons
+  برخص مفتوحة (CC0/CC BY/CC BY-SA/ملك عام) والنسب والرخصة
+  ظاهرة بجانب كل صوت داخل التطبيق.
+- تشغيل/إيقاف عام ولكل صلاة على حدة، مستوى صوت، اهتزاز،
+  عدّاد إقامة اختياري، إيقاف تلاوة القرآن عند الأذان ثم
+  استئنافها، وشاشة أذان كاملة جميلة عند الوقت (الصلاة والوقت
+  والمدينة والتاريخان وزر إيقاف) تظهر فوق شاشة القفل بقدر ما
+  يسمح النظام.
+- **صلاحيات الأذان ظاهرة في شاشته** مع زر تفعيل لكل واحدة:
+  الإشعارات، المنبهات الدقيقة، تجاوز عدم الإزعاج، الشاشة
+  الكاملة، واستثناء توفير البطارية، مع اختبار أذان فوري.
+  بصدق: إن رفضت صلاحية تجاوز عدم الإزعاج أو أوقفت التطبيق
+  قسراً من إعدادات الهاتف أو قيّدته بطارية قاسية فقد لا يؤذن؛
+  خطوات التفعيل (منها vivo) مكتوبة داخل الشاشة. مواقيت الصلاة
+  محسوبة فلكياً وقد تختلف دقيقة عن الرسمية.
+- التحديث اختياري ببطاقة ميزات مضافة/مصلحة كما قبل، ولا
+  خرائط تعود.
+
+- **Full adhan at every prayer time** (drawer → Islamic →
+  Adhan, badged «new», plus a button on the prayer/qibla
+  screen): rings with the app closed via exact Android alarms
+  and while the phone is silent via the alarm audio channel,
+  for the selected place and its country method, rescheduled
+  instantly on place/method change, boot, and time/timezone
+  changes.
+- **Choice of adhan voice** from real recordings bundled for
+  offline use, each with preview: Makkah (Masjid al-Haram),
+  Madinah (Prophet's Mosque), Maghrebi (Hassan II Mosque,
+  Casablanca), Shami (Sabah Fakhry), Classic, a short adhan
+  (Aaqib Azeez), and a special Fajr adhan with «prayer is
+  better than sleep», plus the original calm tone and the
+  system notification sound. Recordings are from Wikimedia
+  Commons under open licences (CC0/CC BY/CC BY-SA/public
+  domain), credited with licence beside each voice in-app.
+- Master and per-prayer switches, volume, vibration, optional
+  iqama countdown, Qur'an recitation pauses for the adhan and
+  resumes, and a beautiful full adhan screen at prayer time
+  over the lock screen as the system allows.
+- **Adhan permissions are visible in its screen** with an
+  enable button for each: notifications, exact alarms, Do Not
+  Disturb bypass, full-screen, and battery exemption, plus an
+  instant adhan test. Honestly: if DND bypass is refused, the
+  app is force-stopped, or harsh battery saving restricts it,
+  the adhan may not ring; enable steps (including vivo) are in
+  the screen. Prayer times are calculated and may differ by a
+  minute from official times.
+- Optional update with added/fixed features card as before; no
+  maps return.
+
 ## الجديد في v1.12.0 — مصحف كما تطبيقات المصحف / New in v1.12.0
 
 - **المصحف صفحة كاملة الشاشة** (القرآن ← المصحف المدني، بشارة
