@@ -13,6 +13,36 @@ sounds that follow rain/wind/snow/thunder intensity, hourly and 14-day
 forecasts, air quality, moon phase, prayer times set automatically for the selected place, the complete Holy Quran as embedded text with recitation by every reciter in the source and offline downloads, and both Gregorian and Hijri dates.
 
 
+## الجديد في v1.12.0 — مصحف كما تطبيقات المصحف / New in v1.12.0
+
+- **المصحف صفحة كاملة الشاشة** (القرآن ← المصحف المدني، بشارة
+  «جديد»): 604 صفحات بإطار فاخر نهاري/ليلي من الحافة للحافة،
+  رأس سورة/جزء ورقم صفحة، تقليب بالإصبع بحركة صفحة وتقلب
+  تلقائي مع الصوت، وبلا أشرطة دائمة.
+- **لمس أي آية** يظللها ويفتح قائمة سفلية: استماع من هنا،
+  تكرار الآية، تكرار مقطع، تفسير، ترجمة/معنى، علامة مرجعية،
+  نسخ، مشاركة، وإخفاء النص للتحفيظ.
+- **شريط أدوات عابر**: فهرس سور (مع بحث) وأجزاء وصفحات، بحث
+  آية بالكلمة أو برقمها، علامات مرجعية، قارئ، تشغيل/إيقاف،
+  سرعة تلاوة، ليلي/نهاري وثيمات مصحف، وتكبير/تصغير الخط.
+- التظليل مع كل القراء الـ176 كما في v1.11.0 (بسملة وحدها
+  عدا الفاتحة والتوبة، بلا تداخل)، وأكمل من حيث توقفت.
+- الصفحة مرسومة بنص Tanzil (CC BY) وخط Amiri Quran (OFL)
+  وتقسيم صفحات Tanzil؛ ليست صورة ممسوحة، وكسر الأسطر تقريبي.
+
+- **Full-screen mushaf** (Quran → Madani mushaf, “New” badge):
+  604 framed day/night pages edge to edge, swipe and
+  audio-following turns, no permanent bars.
+- **Tap any ayah** to highlight it and open its sheet: play
+  from here, repeat ayah/passage, tafsir, translation,
+  bookmark, copy, share, hide text for memorisation.
+- **Transient toolbar**: surah/juz/page index with search,
+  ayah search, bookmarks, reciter, play/pause, speed,
+  night/day and mushaf themes, font size.
+- Highlighting for all 176 reciters as in v1.11.0, resume
+  where you stopped. Pages are drawn from Tanzil text
+  (CC BY) in Amiri Quran (OFL), not scanned images.
+
 ## الجديد في v1.11.0 — بلا خرائط ومصحف كامل الشاشة / New in v1.11.0
 
 - **أُزيل كل ما يخص الخرائط نهائياً**: تبويب الخريطة والرادار
