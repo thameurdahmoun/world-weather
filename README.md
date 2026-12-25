@@ -13,22 +13,16 @@ sounds that follow rain/wind/snow/thunder intensity, hourly and 14-day
 forecasts, air quality, moon phase, prayer times set automatically for the selected place, the complete Holy Quran as embedded text with recitation by every reciter in the source and offline downloads, and both Gregorian and Hijri dates.
 
 
-## الجديد في v1.14.0 — عدّاد مجهول / New in v1.14.0
+## الجديد في v1.14.1 — إزالة العدّاد / New in v1.14.1
 
-- **إحصائيات مجهولة** (المزيد ← الإحصائيات المجهولة، بشارة
-  «جديد»، وأيضاً من القائمة الجانبية ← الإعدادات): مرة واحدة في
-  اليوم يزيد التطبيق عدّاداً مجهولاً بواحد مع رقم النسخة ولغة
-  الواجهة فقط، ليعرف المصمّم كم جهازاً يستعمل الرفيق. لا يُرسل
-  اسم ولا هاتف ولا موقع ولا أي معلومة شخصية، والإرسال صامت
-  لا يعطّل الفتح، ويمكن إيقافه من الإعدادات متى شئت. العدّاد
-  عند خدمة مجانية خارجية باسم سرّي والأعداد تقريبية.
-- Anonymous statistics (More → Anonymous statistics, badged
-  new): once a day the app increments an anonymous counter by one,
-  with only the app version and interface language, so the
-  designer knows how many devices use Al-Rafiq. No name, phone,
-  location, device identifier or personal information is ever sent;
-  sending is silent and never blocks opening, and it can be
-  turned off in settings at any time.
+- **أُزيل عدّاد الاستعمال والإحصائيات نهائياً بطلب المصمّم**:
+  لا إشارة يومية، لا إعداد إحصائيات في المزيد أو القائمة
+  الجانبية، ولا أي إرسال لعدّاد خارجي. التطبيق كما في
+  v1.13.0 تماماً، والأذان الكامل وباقي الميزات كما هي.
+- The usage counter and statistics were removed completely at
+  the designer's request: no daily signal, no statistics
+  setting, and nothing sent to any external counter. The app
+  is exactly as in v1.13.0, with the full adhan unchanged.
 
 ## الجديد في v1.13.0 — الأذان الكامل / New in v1.13.0
 
